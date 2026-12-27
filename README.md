@@ -1,191 +1,93 @@
-<h1 align="center">Hi 👋, I'm Muhammad Arabi</h1>
+# Muhammad Arabi
 
-<h3 align="center">
-Software Engineering Student • Cyber Security Engineering Intern • Backend • AI • Flutter
-</h3>
-
-<p align="center">
-Passionate about solving real-world problems through software engineering, building practical applications, and continuously learning modern technologies.
-</p>
-
-<p align="center">
-
-<a href="mailto:khanarabi80@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/muhammad-arabi-b62493238/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://medium.com/@khanarabi80">
-<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-
-<a href="./resume/Muhammad_Arabi_Resume.pdf">
-<img src="https://img.shields.io/badge/Resume-DC3545?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<table>
-<tr>
-
-<td width="60%">
-
-## 👨‍💻 About Me
-
-🎓 Software Engineering student at **COMSATS University Islamabad**
-
-💼 Cyber Security Engineering Intern at **Bank of Khyber**
-
-💡 Interested in **Backend Engineering**, **Artificial Intelligence**, and **Mobile App Development**
-
-📚 Currently strengthening my problem-solving skills through **Data Structures & Algorithms** while building practical software projects.
-
-⚽ Outside programming, I enjoy reading, football, gaming, and writing technical articles.
-
-</td>
-
-<td width="40%" align="center">
-
-<img src="https://github.com/mhmzdev/mhmzdev/blob/master/code.gif?raw=true" width="95%"/>
-
-</td>
-
-</tr>
-</table>
-
----
-
-# 💼 Experience
-
-### Cyber Security Engineering Intern
-
-**Bank of Khyber**
-
-📅 June 2026 – August 2026
-
-- Learning enterprise cybersecurity practices
-- Working in a banking security environment
-- Gaining hands-on exposure to cybersecurity operations
-
----
-
-# 🎯 Current Focus
-
-- 📘 Striver A2Z DSA Sheet
-- ⚙️ Backend Development
-- 📱 Flutter App Development
-- 🤖 Artificial Intelligence
-- 🏗️ System Design
-- 🚀 Building portfolio-quality projects
-
----
-
-# 🛠️ Tech Stack
-
-### Languages
+Software Engineering student at **COMSATS University Islamabad** (2024–2028), focused on software engineering and systems design, applied artificial intelligence, machine learning and AI model evaluation, mobile application development, emerging technologies, and research.
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=cpp,java,python,dart,js,sql"/>
-
-</p>
-
-### Frameworks & Libraries
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=flutter,firebase,tensorflow"/>
-
-</p>
-
-### Databases
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres"/>
-
-</p>
-
-### Tools & Technologies
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux"/>
-
+  <a href="https://muhammad-arabi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-muhammad--arabi.vercel.app-005553?style=flat-square" alt="Portfolio Website" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-arabi/"><img src="https://img.shields.io/badge/LinkedIn-muhammad--arabi-1F6E6C?style=flat-square" alt="LinkedIn Profile" /></a>
+  <a href="https://medium.com/@khanarabi80"><img src="https://img.shields.io/badge/Medium-@khanarabi80-323238?style=flat-square" alt="Medium Profile" /></a>
 </p>
 
 ---
 
-# 📌 Featured Projects
+## Currently Building
 
-> I'm currently building projects that showcase my software engineering skills.
->
-> This section will feature my best work as my portfolio grows.
-
----
-
-# ✍️ Latest Article
-
-### 📖 From Medicine to Software Engineering
-
-Sharing my journey into software engineering, the lessons I've learned, and why I chose this path.
-
-➡️ **Read here**
-
-https://medium.com/@khanarabi80/from-medicine-to-software-engineering-2dfadb9cca6d
+- **[Bunyad](https://muhammad-arabi.vercel.app/work/bunyad)** *(Ongoing Final Year Project — COMSATS University Islamabad)*  
+  Currently under development as my final year project. Bunyad is intended to be a construction planning and management platform connecting residential construction planning, material estimation, procurement, scheduling, and site management across web and mobile interfaces.
+- **Research & Learning Focus**  
+  Deepening my work across applied AI, model evaluation and RLHF workflows, agentic workflows and RAG, software systems design, and emerging technology exploration with Research Circle.
 
 ---
 
-# 📚 Currently Learning
+## Selected Projects
 
-- Data Structures & Algorithms
-- Backend Development
-- Flutter
-- Database Design
-- System Design
-- Artificial Intelligence
+| Project | Focus | Overview | Case Study |
+| :--- | :--- | :--- | :--- |
+| **Bunyad** | Ongoing Final Year Project | Construction planning and management platform under development, intended to connect residential planning, material estimation, procurement, scheduling, and site management across web and mobile interfaces. | [Case Study](https://muhammad-arabi.vercel.app/work/bunyad) |
+| **HostelHub** | Flutter · Android | Mobile application designed to simplify hostel management, including resident records, room and bed allocation, rent collection, payment tracking, and deposit settlements. | [Case Study](https://muhammad-arabi.vercel.app/work/hostelhub) |
+| **LessonSpool** | Flutter · EdTech & Generative AI | AI-powered video-to-course studio designed to help content creators transform educational videos into structured learning experiences with AI-assisted course creation and human-in-the-loop review. | [Case Study](https://muhammad-arabi.vercel.app/work/lessonspool) |
+| **Facial Emotion Recognition System** | Python · DCNN · TensorFlow | Deep Convolutional Neural Network pipeline trained on preprocessed and augmented facial image datasets, incorporating probability theory and swarm optimization for multi-class expression classification. | [Case Study](https://muhammad-arabi.vercel.app/work/facial-emotion-recognition) |
+| **Flutter Expense Tracker** | Flutter · Dart · Provider | Mobile utility for tracking daily spending habits using centralized Provider state management, memory-efficient `ListView.builder` feeds, and local asynchronous storage. | [Case Study](https://muhammad-arabi.vercel.app/work/flutter-expense-tracker) |
 
----
-
-# 🎯 Goals for 2026
-
-- ✅ Complete Striver A2Z DSA Sheet
-- 🚀 Build production-quality software projects
-- 📈 Strengthen Backend Development skills
-- 🤝 Contribute to Open Source
-- 💼 Secure a Software Engineering Internship
+Full archive: **[muhammad-arabi.vercel.app/work](https://muhammad-arabi.vercel.app/work)**
 
 ---
 
-# 📫 Let's Connect
+## Tech Stack
 
-Feel free to reach out if you'd like to discuss software engineering, backend development, AI, Flutter, or opportunities to collaborate.
+### Hands-On Experience
 
-<p>
+- **Programming Languages:** `Python` · `Java` · `C++` · `Dart` · `JavaScript`
+- **Mobile Development:** `Flutter` · `Provider`
+- **Web Development:** `HTML5` · `CSS3` · `PHP` · `REST APIs`
+- **Artificial Intelligence & Machine Learning:** `TensorFlow` · `NumPy` · `Pandas` · `AI Evaluation & RLHF`
+- **Databases:** `MySQL` · `SQL`
+- **Development Tools:** `Git` · `GitHub` · `VS Code` · `IntelliJ IDEA`
 
-<a href="mailto:khanarabi80@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+### Currently Exploring
 
-<a href="https://www.linkedin.com/in/muhammad-arabi-b62493238/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://medium.com/@khanarabi80">
-<img src="https://cdn.simpleicons.org/medium/000000" height="48"/>
-</a>
-
-</p>
+- `Spring Boot` · `Quantum Computing` · `Agentic Workflows & RAG` · `IoT, XR & Digital Twins`
 
 ---
 
-<p align="center">
+## Experience & Community
 
-<i>"The best way to learn is to build."</i>
+### Experience & Technical Training
 
-</p>
+- **AI Response Evaluator — Turing** *(Remote · 2026)*  
+  Evaluated 100+ AI-generated responses using structured rubrics for instruction following, task completion, factual accuracy, and quality; performed QA reviews and contributed human feedback to RLHF alignment workflows.
+
+- **Erasmus+ CATCH_VR Summer Bootcamp 2026 — GIKI, Topi** *(August 3–20, 2026)*  
+  Completed technical training in immersive technologies, Internet of Things (IoT), and digital twins.
+
+- **Cybersecurity Intern — Bank of Khyber** *(June – August 2026)*  
+  Completed an enterprise cybersecurity internship working with Kaspersky and Forcepoint across endpoint security, DLP, SIEM log analysis, threat hunting, alert triage, privileged access management (PAM), vulnerability scanning, patch deployment, and Active Directory administration.
+
+### Community & Leadership
+
+- **Quantum Computing Wing Co-Lead** — Research Circle
+- **Event Management Lead** — CDS
+- **Mobile Development Volunteer** — Google Developer Group on Campus (GDGoC) CUI
+- **Volunteer** — IEEE Student Branch, COMSATS University Islamabad
+
+Full timeline: **[muhammad-arabi.vercel.app/journey](https://muhammad-arabi.vercel.app/journey)**
+
+---
+
+## Writing & Research
+
+- **[From Medicine to Software Engineering](https://medium.com/@khanarabi80/from-medicine-to-software-engineering-2dfadb9cca6d)** — *Medium*  
+  A personal reflection on pivoting from a pre-medical path into software engineering and the lessons that shaped that transition.
+
+Follow ongoing notes and essays on **[Medium](https://medium.com/@khanarabi80)** or in my portfolio archive at **[muhammad-arabi.vercel.app/writing](https://muhammad-arabi.vercel.app/writing)**.
+
+---
+
+## Connect With Me
+
+- **Portfolio:** [muhammad-arabi.vercel.app](https://muhammad-arabi.vercel.app/)
+- **Resume:** [View Resume (PDF)](https://muhammad-arabi.vercel.app/documents/resume.pdf)
+- **LinkedIn:** [linkedin.com/in/muhammad-arabi](https://www.linkedin.com/in/muhammad-arabi/)
+- **Medium:** [medium.com/@khanarabi80](https://medium.com/@khanarabi80)
+- **Instagram:** [instagram.com/_i.arabi](https://www.instagram.com/_i.arabi/)
+- **Email:** [khanarabi80@gmail.com](mailto:khanarabi80@gmail.com)
